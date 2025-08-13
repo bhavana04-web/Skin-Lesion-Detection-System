@@ -74,14 +74,14 @@ export default function Contact() {
               {
                 icon: <Phone className="w-6 h-6 text-purple-400" />,
                 title: "Phone",
-                info: "+91 94237 2693",
+                info: "+91 81439 42769",
                 description: "Mon-Fri from 9 AM to 6 PM IST",
               },
               {
                 icon: <MapPin className="w-6 h-6 text-green-400" />,
                 title: "Office",
-                info: "Bangalore, India",
-                description: "123 Tech Park, Whitefield, 560066",
+                info: "Pune, India",
+                description: "Aundh, Pune",
               },
             ].map((item, index) => (
               <motion.div
