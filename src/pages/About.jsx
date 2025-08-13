@@ -86,15 +86,11 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-8">
             {[
               {
-                name: "Siddhesh Zalte",
+                name: "Bhavana Vuggina",
                 role: "Chief Medical Officer",
-                image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=300",
+                image: "C:\Users\Bhavana\Downloads\DermAI-main\public\bhavana photo.jpg",
               },
-              {
-                name: "Michael Roberts",
-                role: "Chief Technology Officer",
-                image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=300",
-              },
+              
             ].map((member, index) => (
               <motion.div
                 key={index}
